@@ -1,55 +1,55 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "article": {
-    "pmid": "43098573",
-    "title": "Effects of arts interventions and arts-based interventions on stress, cortisol levels and blood pressure among workers: a systematic review and meta-analysis.",
-    "authors": "Suon P, Kamarul Zaman M, Mohd Azahar N",
-    "journal": "BMJ Open",
-    "pubdate": "2026 Nov 26",
-    "abstract": "To evaluate the effects of arts interventions and arts-based interventions on perceived/occupational stress, trauma-related stress, cortisol levels and blood pressure among workers.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43098573/",
+    "pmid": "43105529",
+    "title": "Effects of different interventions on smoking cessation in patients with chronic respiratory diseases: a systematic review and network meta-analysis.",
+    "authors": "Li G, Wang Y, Meng Y",
+    "journal": "Front Public Health",
+    "pubdate": "2026",
+    "abstract": "Chronic respiratory diseases (CRDs) impose a substantial global burden, and smoking cessation is the single most effective intervention to slow disease progression and reduce mortality. To date, no network meta-analysis has examined whether combining COPD and non-COPD CRDs alters effect estimates compared with a COPD-only analysis.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43105529/",
     "score": 21
   },
   "alternates": [
     {
-      "pmid": "43096777",
-      "title": "Effects of Milk or Yogurt Supplementation on Bone Health, Body Composition, and Gut Microbiota in Canadian Young Adults: Protocol for a Three-Arm Parallel-Group Randomized Controlled Trial.",
-      "authors": "Uzair SA, Monroy-Valle M, Shafiee M",
-      "journal": "JMIR Res Protoc",
+      "pmid": "43106099",
+      "title": "Efficacy of Hyaluronic Acid for the Treatment of Black Triangles: A Systematic Review, Meta-Analysis, and Meta-Regression.",
+      "authors": "Rueda-Picón A, Montiel-Company JM, Camañes-Gonzalvo S",
+      "journal": "Med Oral Patol Oral Cir Bucal",
+      "pubdate": "2026 Nov 28",
+      "abstract": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43106099/",
+      "score": 19
+    },
+    {
+      "pmid": "43102911",
+      "title": "Short-term repeatability of saliva-based epigenetic age measurements: implications for longitudinal intervention studies.",
+      "authors": "Cheishvili D, Wong S, Fok A",
+      "journal": "Aging (Albany NY)",
       "pubdate": "2026 Nov 25",
       "abstract": "",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43096777/",
-      "score": 17
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43102911/",
+      "score": 7
     },
     {
-      "pmid": "43094851",
-      "title": "Hyperbaric oxygen therapy and cardiorespiratory fitness: the strongest prognostic markers of health and ageing improve across more than 1,000 patients, consistent with controlled trials.",
-      "authors": "Yaakobi E, Bentzur K, Hadanny A",
-      "journal": "Front Aging",
+      "pmid": "43105878",
+      "title": "Mapping Intervention-Oriented Autophagy and Mitophagy Research in Osteoarthritis: A Bibliometric Analysis and Therapeutic Evidence Map.",
+      "authors": "Wang D, Hei X, Zhao Y",
+      "journal": "J Inflamm Res",
       "pubdate": "2026",
       "abstract": "",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43094851/",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43105878/",
       "score": 7
     },
     {
-      "pmid": "43096111",
-      "title": "Violet Light-Induced Changes in Voice Vitality Indices and Their Associations With Sleep Improvement in Patients With Depression.",
-      "authors": "Noda Y, Nakamura M, Hayano M",
-      "journal": "J Integr Neurosci",
-      "pubdate": "2026 Nov 18",
+      "pmid": "43101846",
+      "title": "Integrated Transcriptomic and Proteomic Analysis Reveals Altitude-Associated Molecular Responses in the Honey Bee (Apis mellifera).",
+      "authors": "Wang K, He L, Zheng M",
+      "journal": "Ecol Evol",
+      "pubdate": "2026 Dec",
       "abstract": "",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43096111/",
-      "score": 7
-    },
-    {
-      "pmid": "43096121",
-      "title": "Nasal Respiratory Training Induces Neuromorphological Changes in Hippocampus and Default Mode Network Structures Accompanied by Reduced Physiological Stress Parameters - A Randomized MRI Trial.",
-      "authors": "Silenko A, Reckner T, Hübner R",
-      "journal": "J Integr Neurosci",
-      "pubdate": "2026 Nov 12",
-      "abstract": "",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43096121/",
-      "score": 7
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43101846/",
+      "score": 5
     }
   ]
 }
