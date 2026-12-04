@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-04",
+  "article": {
+    "pmid": "43131237",
+    "title": "Supporting women who have served in the Armed Forces with a smartphone app to reduce alcohol consumption: A randomized controlled trial.",
+    "authors": "Williamson G, Carr E, Varghese R",
+    "journal": "PLOS Digit Health",
+    "pubdate": "2026 Dec",
+    "abstract": "Alcohol misuse is common in the UK Armed Forces community, with prevalence higher than in the general population. Digital health interventions for alcohol reduction have largely focused on men, but women who have served also report higher alcohol consumption than those in the general population. This two-arm, participant-blinded randomised controlled trial evaluated whether allocation to DrinksRation, compared with BeAlcoholSmart, was associated with reductions in self-reported weekly alcohol consumption among women who had served. Eligible participants were women who had served. Recruitment, consent and data collection were completed remotely. The primary outcome was between-group difference in change in self-reported weekly alcohol consumption from baseline to day 84, measured using the 7-day Timeline Follow-Back. The secondary outcome was the between-group difference in change in Alcohol Use Disorders Identification Test (AUDIT) score from baseline to day 84. Process outcomes included app engagement and usability. Eighty-eight women had baseline data available, of whom 80 contributed at least one outcome to the analyses and 64 completed the day 84 assessment. At day 84, allocation to DrinksRation was associated with greater reductions in weekly alcohol consumption than control, with an adjusted mean difference of -11.6 units (95% CI [-19.7, -3.6]; p&#x2009;=&#x2009;0.005). AUDIT scores were also lower at follow-up in the intervention group compared with control, with an adjusted mean difference of -3.9 (95% CI [-6.9, -1.0]; p&#x2009;=&#x2009;0.01). Usability scores at day 28 were higher for DrinksRation across all domains, although these findings should be interpreted in the context of differences between DrinksRation and BeAlcoholSmart. No serious adverse events or technical issues were reported. In this analysed sample, allocation to DrinksRation was associated with reduced alcohol consumption and lower AUDIT scores among women who had served in the UK Armed Forces, supporting further evaluation of tailored digital interventions for this underserved population. Trial Registration: ClinicalTrials.gov (trial registration: NCT05970484).",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43131237/",
+    "score": 17
+  },
+  "alternates": [
+    {
+      "pmid": "43131529",
+      "title": "Parent-Administered Pediatric Tuina With Routine Care Versus Routine Care Alone for Pediatric Functional Dyspepsia: Protocol for a Pilot Randomized Controlled Trial.",
+      "authors": "Chen S, Zhang J, Ren G",
+      "journal": "JMIR Res Protoc",
+      "pubdate": "2026 Dec 3",
+      "abstract": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43131529/",
+      "score": 17
+    },
+    {
+      "pmid": "43131048",
+      "title": "Early vs Late Time-Restricted Eating in Youths With Obesity: A Randomized Clinical Trial.",
+      "authors": "Bakhsh J, Vu MH, Patel RR",
+      "journal": "JAMA Netw Open",
+      "pubdate": "2026 Dec 1",
+      "abstract": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43131048/",
+      "score": 7
+    },
+    {
+      "pmid": "43131966",
+      "title": "Restoring Physiological Flow, an Emerging Measure of Valve Performance Following Aortic Valve Interventions.",
+      "authors": "Maznyczka A, Cavalcante JL, Garg P",
+      "journal": "JACC Adv",
+      "pubdate": "2026 Dec 2",
+      "abstract": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43131966/",
+      "score": 7
+    },
+    {
+      "pmid": "43132220",
+      "title": "Development and Internal Validation of a Machine-Learning Model for Technical Success in Chronic Total Occlusion Percutaneous Coronary Intervention.",
+      "authors": "Tsourous M, Vichos T, Carvalho PEP",
+      "journal": "Hellenic J Cardiol",
+      "pubdate": "2026 Dec 3",
+      "abstract": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43132220/",
+      "score": 7
+    }
+  ]
+}
