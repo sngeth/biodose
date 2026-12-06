@@ -1,55 +1,55 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "article": {
-    "pmid": "43131237",
-    "title": "Supporting women who have served in the Armed Forces with a smartphone app to reduce alcohol consumption: A randomized controlled trial.",
-    "authors": "Williamson G, Carr E, Varghese R",
-    "journal": "PLOS Digit Health",
-    "pubdate": "2026 Dec",
-    "abstract": "Alcohol misuse is common in the UK Armed Forces community, with prevalence higher than in the general population. Digital health interventions for alcohol reduction have largely focused on men, but women who have served also report higher alcohol consumption than those in the general population. This two-arm, participant-blinded randomised controlled trial evaluated whether allocation to DrinksRation, compared with BeAlcoholSmart, was associated with reductions in self-reported weekly alcohol consumption among women who had served. Eligible participants were women who had served. Recruitment, consent and data collection were completed remotely. The primary outcome was between-group difference in change in self-reported weekly alcohol consumption from baseline to day 84, measured using the 7-day Timeline Follow-Back. The secondary outcome was the between-group difference in change in Alcohol Use Disorders Identification Test (AUDIT) score from baseline to day 84. Process outcomes included app engagement and usability. Eighty-eight women had baseline data available, of whom 80 contributed at least one outcome to the analyses and 64 completed the day 84 assessment. At day 84, allocation to DrinksRation was associated with greater reductions in weekly alcohol consumption than control, with an adjusted mean difference of -11.6 units (95% CI [-19.7, -3.6]; p&#x2009;=&#x2009;0.005). AUDIT scores were also lower at follow-up in the intervention group compared with control, with an adjusted mean difference of -3.9 (95% CI [-6.9, -1.0]; p&#x2009;=&#x2009;0.01). Usability scores at day 28 were higher for DrinksRation across all domains, although these findings should be interpreted in the context of differences between DrinksRation and BeAlcoholSmart. No serious adverse events or technical issues were reported. In this analysed sample, allocation to DrinksRation was associated with reduced alcohol consumption and lower AUDIT scores among women who had served in the UK Armed Forces, supporting further evaluation of tailored digital interventions for this underserved population. Trial Registration: ClinicalTrials.gov (trial registration: NCT05970484).",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43131237/",
-    "score": 17
+    "pmid": "43142122",
+    "title": "Impact of preoperative rehabilitation on postoperative outcomes after lung cancer surgery: a systematic review and meta-analysis.",
+    "authors": "Aliev D, Diez C, Larisch C",
+    "journal": "J Thorac Dis",
+    "pubdate": "2026 Nov 30",
+    "abstract": "Postoperative morbidity remains a major challenge following lung cancer surgery. Preoperative rehabilitation (prehabilitation) has emerged as a strategy to improve postoperative outcomes, though its role and optimal execution in thoracic surgery remain unclear. This systematic review and meta-analysis aimed to evaluate the impact of prehabilitation on postoperative outcomes after elective lung cancer surgery.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43142122/",
+    "score": 19
   },
   "alternates": [
     {
-      "pmid": "43131529",
-      "title": "Parent-Administered Pediatric Tuina With Routine Care Versus Routine Care Alone for Pediatric Functional Dyspepsia: Protocol for a Pilot Randomized Controlled Trial.",
-      "authors": "Chen S, Zhang J, Ren G",
-      "journal": "JMIR Res Protoc",
-      "pubdate": "2026 Dec 3",
+      "pmid": "43140538",
+      "title": "Effects of a hypnosis-based psychological skills training program on anxiety, self-confidence and stress-related psychological characteristics in young female athletes: a prospective, non-randomized field study.",
+      "authors": "Tušak M, Tušak M, Di Corrado D",
+      "journal": "Front Psychol",
+      "pubdate": "2026",
       "abstract": "",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43131529/",
-      "score": 17
-    },
-    {
-      "pmid": "43131048",
-      "title": "Early vs Late Time-Restricted Eating in Youths With Obesity: A Randomized Clinical Trial.",
-      "authors": "Bakhsh J, Vu MH, Patel RR",
-      "journal": "JAMA Netw Open",
-      "pubdate": "2026 Dec 1",
-      "abstract": "",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43131048/",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43140538/",
       "score": 7
     },
     {
-      "pmid": "43131966",
-      "title": "Restoring Physiological Flow, an Emerging Measure of Valve Performance Following Aortic Valve Interventions.",
-      "authors": "Maznyczka A, Cavalcante JL, Garg P",
-      "journal": "JACC Adv",
-      "pubdate": "2026 Dec 2",
+      "pmid": "43140556",
+      "title": "A randomized, placebo-controlled, double-blinded clinical trial: evaluating the effects of Cistanche deserticola Y.C.Ma and Osmanthus fragrans (Thunb.) Lour. extracts on aging-related skin conditions in healthy women.",
+      "authors": "Zhang Y, Dai D, Li Y",
+      "journal": "Front Med (Lausanne)",
+      "pubdate": "2026",
       "abstract": "",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43131966/",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43140556/",
       "score": 7
     },
     {
-      "pmid": "43132220",
-      "title": "Development and Internal Validation of a Machine-Learning Model for Technical Success in Chronic Total Occlusion Percutaneous Coronary Intervention.",
-      "authors": "Tsourous M, Vichos T, Carvalho PEP",
-      "journal": "Hellenic J Cardiol",
-      "pubdate": "2026 Dec 3",
+      "pmid": "43140513",
+      "title": "Targeting mitochondrial dysfunction with HSP70 modulators for neuroprotection in experimental traumatic brain injury combined with acoustic barotrauma.",
+      "authors": "Belenichev I, Popazova O, Ryzhenko V",
+      "journal": "Front Neurosci",
+      "pubdate": "2026",
       "abstract": "",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43132220/",
-      "score": 7
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43140513/",
+      "score": 5
+    },
+    {
+      "pmid": "43140531",
+      "title": "Predicting new-onset major depressive disorder in diffuse large B-cell lymphoma via machine learning: insights into neuro-immune interactions using SHAP.",
+      "authors": "Yan K, Chen L, Liao X",
+      "journal": "Front Psychiatry",
+      "pubdate": "2026",
+      "abstract": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43140531/",
+      "score": 5
     }
   ]
 }
