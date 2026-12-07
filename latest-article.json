@@ -1,55 +1,55 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "article": {
-    "pmid": "43142122",
-    "title": "Impact of preoperative rehabilitation on postoperative outcomes after lung cancer surgery: a systematic review and meta-analysis.",
-    "authors": "Aliev D, Diez C, Larisch C",
-    "journal": "J Thorac Dis",
-    "pubdate": "2026 Nov 30",
-    "abstract": "Postoperative morbidity remains a major challenge following lung cancer surgery. Preoperative rehabilitation (prehabilitation) has emerged as a strategy to improve postoperative outcomes, though its role and optimal execution in thoracic surgery remain unclear. This systematic review and meta-analysis aimed to evaluate the impact of prehabilitation on postoperative outcomes after elective lung cancer surgery.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43142122/",
-    "score": 19
+    "pmid": "43142331",
+    "title": "Long-Term Enhancement Effects of Multisession Transcutaneous Vagus Nerve Stimulation During Inhibitory Control Training.",
+    "authors": "Wang C, Liu Z, Qin Y",
+    "journal": "Neuromodulation",
+    "pubdate": "2026 Nov 10",
+    "abstract": "Inhibitory control training (ICT) has shown only minimal effects and a lack of transfer in improving the ability of inhibitory control (IC). Transcutaneous vagus nerve stimulation (tVNS) may influence neuroplasticity and cognitive training effects. The objective of this study is to investigate whether multisession tVNS during ICT could positively affect training task performance, transfer effects to untrained cognitive abilities, and produces long-term effects in healthy young adults.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43142331/",
+    "score": 7
   },
   "alternates": [
     {
-      "pmid": "43140538",
-      "title": "Effects of a hypnosis-based psychological skills training program on anxiety, self-confidence and stress-related psychological characteristics in young female athletes: a prospective, non-randomized field study.",
-      "authors": "Tušak M, Tušak M, Di Corrado D",
-      "journal": "Front Psychol",
-      "pubdate": "2026",
+      "pmid": "43143547",
+      "title": "Enriched eggs as a sustainable approach to enhance omega-3 status in elite athletes.",
+      "authors": "Hooks MP, Madigan SM, Thielecke F",
+      "journal": "J Int Soc Sports Nutr",
+      "pubdate": "2026 Dec 30",
       "abstract": "",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43140538/",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43143547/",
       "score": 7
     },
     {
-      "pmid": "43140556",
-      "title": "A randomized, placebo-controlled, double-blinded clinical trial: evaluating the effects of Cistanche deserticola Y.C.Ma and Osmanthus fragrans (Thunb.) Lour. extracts on aging-related skin conditions in healthy women.",
-      "authors": "Zhang Y, Dai D, Li Y",
-      "journal": "Front Med (Lausanne)",
-      "pubdate": "2026",
+      "pmid": "43143844",
+      "title": "The Effect of L-Carnitine Supplementation on Clinical, Inflammatory and Oxidative Stress Parameters in Acute Ischemic Stroke Patients: A Triple-Blinded Randomized Clinical Trial.",
+      "authors": "Hajjarzadeh S, Zarei M, Rafie S",
+      "journal": "Food Sci Nutr",
+      "pubdate": "2026 Dec",
       "abstract": "",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43140556/",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43143844/",
       "score": 7
     },
     {
-      "pmid": "43140513",
-      "title": "Targeting mitochondrial dysfunction with HSP70 modulators for neuroprotection in experimental traumatic brain injury combined with acoustic barotrauma.",
-      "authors": "Belenichev I, Popazova O, Ryzhenko V",
-      "journal": "Front Neurosci",
+      "pmid": "43144359",
+      "title": "Effect of Perioperative Dexmedetomidine on Early Postoperative Sleep Quality in Patients Undergoing Hemorrhoidectomy Under Spinal Anesthesia: A Randomized, Double-Blind, Placebo-Controlled Trial.",
+      "authors": "Huang Y, Yang X, Zhou Y",
+      "journal": "J Pain Res",
       "pubdate": "2026",
       "abstract": "",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43140513/",
-      "score": 5
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43144359/",
+      "score": 7
     },
     {
-      "pmid": "43140531",
-      "title": "Predicting new-onset major depressive disorder in diffuse large B-cell lymphoma via machine learning: insights into neuro-immune interactions using SHAP.",
-      "authors": "Yan K, Chen L, Liao X",
-      "journal": "Front Psychiatry",
-      "pubdate": "2026",
+      "pmid": "43145035",
+      "title": "Natural Compound Ligstroside Ameliorates Age-Related Conditions and Improves Healthspan in Mice and Caenorhabditis elegans.",
+      "authors": "Hu Y, He J, Zhong W",
+      "journal": "Aging Cell",
+      "pubdate": "2026 Dec",
       "abstract": "",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43140531/",
-      "score": 5
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43145035/",
+      "score": 7
     }
   ]
 }
