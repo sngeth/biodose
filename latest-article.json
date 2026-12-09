@@ -1,35 +1,25 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "article": {
-    "pmid": "43148973",
-    "title": "Effects of the Mobile-Based Mediterranean-DASH Intervention for Neurodegenerative Delay Diet Intervention on Cognitive Function and Related Outcomes in Older Adults With Mild Cognitive Impairment: Randomized Controlled Trial.",
-    "authors": "Wang L, Zhang P, Chen H",
-    "journal": "JMIR Mhealth Uhealth",
-    "pubdate": "2026 Dec 7",
-    "abstract": "The mild cognitive impairment (MCI) stage represents a critical window for dementia prevention and intervention. Traditional dietary interventions often face challenges, such as program homogeneity, insufficient individualized support, and temporal or spatial constraints. Mobile health (mHealth) technologies hold promise for addressing these limitations. The modified Mediterranean-DASH Intervention for Neurodegenerative Delay (MIND), designed to promote brain health and delay neurodegeneration, has demonstrated potential for slowing cognitive decline. However, its implementation via mHealth platforms in patients with MCI warrants further investigation.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43148973/",
-    "score": 19
+    "pmid": "43148354",
+    "title": "Productive and physiological responses of laying hens to lipopolysaccharide challenge: a meta-analysis.",
+    "authors": "Felcarek-Hope J, Akbari-Moghaddam-Kakhki R",
+    "journal": "Poult Sci",
+    "pubdate": "2026 Dec 2",
+    "abstract": "Lipopolysaccharide (LPS) challenge is widely used to model immune stress in laying hens, but responses across physiological outcomes have not been quantitatively synthesized. This systematic review and meta-analysis evaluated the effects of LPS challenge on productive performance, eggshell and skeletal traits, jejunal morphology, serum mineral concentrations, and inflammatory cytokines, and examined whether responses differed between single and repeated administration. Ten studies met the eligibility criteria, and the number of eligible LPS-control comparisons varied by outcome. Mean differences were used for outcomes reported on common scales, whereas Hedges' g was used for serum minerals and cytokines. Random effects models were fitted using restricted maximum likelihood with modified Hartung Knapp inference and 95% prediction intervals. LPS challenge reduced hen day egg production by 19.72 percentage points (95% confidence interval: -28.49 to -10.96), egg weight by 2.34&#x202f;g (-3.44 to -1.25), daily feed intake by 14.94&#x202f;g/day (-22.91 to -6.97), and eggshell percentage by 0.50 percentage points (-0.90 to -0.10). Circulating interleukin 6 increased (Hedges' g&#x202f;=&#x202f;2.06; 1.07 to 3.04). Pooled effects on eggshell thickness and breaking strength, tibia breaking strength, jejunal morphology, serum calcium and phosphorus, interleukin 1&#x3b2;, and tumor necrosis factor &#x3b1; were not significant. Among the outcomes tested, only egg production differed significantly by challenge frequency, with a larger estimated reduction after single administration. Heterogeneity was substantial for most outcomes, and most prediction intervals included the null. The small number of contributing studies limited the precision of several outcome estimates and the interpretation of subgroup findings. Overall, the pooled evidence indicated that LPS challenge impaired productive performance, although the magnitude of responses depended strongly on the challenge protocol and experimental context.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43148354/",
+    "score": 13
   },
   "alternates": [
     {
-      "pmid": "43148354",
-      "title": "Productive and physiological responses of laying hens to lipopolysaccharide challenge: a meta-analysis.",
-      "authors": "Felcarek-Hope J, Akbari-Moghaddam-Kakhki R",
-      "journal": "Poult Sci",
-      "pubdate": "2026 Dec 2",
+      "pmid": "43153225",
+      "title": "Changes in Body Composition in Breast Cancer Survivors After a Lifestyle Intervention: A Post Hoc Analysis of the PREDICOP Randomized Clinical Trial.",
+      "authors": "Bonet C, Nadal-Zaragoza N, Castro-Espin C",
+      "journal": "JAMA Netw Open",
+      "pubdate": "2026 Dec 1",
       "abstract": "",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43148354/",
-      "score": 13
-    },
-    {
-      "pmid": "43146227",
-      "title": "Music therapy in heart failure: A systematic review.",
-      "authors": "Eskander C, Peng K, Abchee N",
-      "journal": "Am Heart J Plus",
-      "pubdate": "2026 Dec",
-      "abstract": "",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43146227/",
-      "score": 11
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43153225/",
+      "score": 9
     },
     {
       "pmid": "43144359",
@@ -49,6 +39,16 @@
       "pubdate": "2026 Dec",
       "abstract": "",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43145035/",
+      "score": 7
+    },
+    {
+      "pmid": "43150032",
+      "title": "Cholangiocarcinoma with Radiofrequency Ablation or Photodynamic Therapy (CARP) study: study protocol for a multi-center, randomized, controlled trial comparing endobiliary radiofrequency ablation and photodynamic therapy in patients with advanced perihilar cholangiocarcinomas.",
+      "authors": "Vu Trung K, Prettin C, Wannhoff A",
+      "journal": "BMC Gastroenterol",
+      "pubdate": "2026 Dec 6",
+      "abstract": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43150032/",
       "score": 7
     }
   ]
