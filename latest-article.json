@@ -1,54 +1,54 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "article": {
-    "pmid": "43148354",
-    "title": "Productive and physiological responses of laying hens to lipopolysaccharide challenge: a meta-analysis.",
-    "authors": "Felcarek-Hope J, Akbari-Moghaddam-Kakhki R",
-    "journal": "Poult Sci",
-    "pubdate": "2026 Dec 2",
-    "abstract": "Lipopolysaccharide (LPS) challenge is widely used to model immune stress in laying hens, but responses across physiological outcomes have not been quantitatively synthesized. This systematic review and meta-analysis evaluated the effects of LPS challenge on productive performance, eggshell and skeletal traits, jejunal morphology, serum mineral concentrations, and inflammatory cytokines, and examined whether responses differed between single and repeated administration. Ten studies met the eligibility criteria, and the number of eligible LPS-control comparisons varied by outcome. Mean differences were used for outcomes reported on common scales, whereas Hedges' g was used for serum minerals and cytokines. Random effects models were fitted using restricted maximum likelihood with modified Hartung Knapp inference and 95% prediction intervals. LPS challenge reduced hen day egg production by 19.72 percentage points (95% confidence interval: -28.49 to -10.96), egg weight by 2.34&#x202f;g (-3.44 to -1.25), daily feed intake by 14.94&#x202f;g/day (-22.91 to -6.97), and eggshell percentage by 0.50 percentage points (-0.90 to -0.10). Circulating interleukin 6 increased (Hedges' g&#x202f;=&#x202f;2.06; 1.07 to 3.04). Pooled effects on eggshell thickness and breaking strength, tibia breaking strength, jejunal morphology, serum calcium and phosphorus, interleukin 1&#x3b2;, and tumor necrosis factor &#x3b1; were not significant. Among the outcomes tested, only egg production differed significantly by challenge frequency, with a larger estimated reduction after single administration. Heterogeneity was substantial for most outcomes, and most prediction intervals included the null. The small number of contributing studies limited the precision of several outcome estimates and the interpretation of subgroup findings. Overall, the pooled evidence indicated that LPS challenge impaired productive performance, although the magnitude of responses depended strongly on the challenge protocol and experimental context.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43148354/",
-    "score": 13
+    "pmid": "43159712",
+    "title": "Effects of Biofeedback Interventions on Psychological, Physiological, and Pain-Related Outcomes in Employees: Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
+    "authors": "Ye X, Liang R, Liu R",
+    "journal": "J Med Internet Res",
+    "pubdate": "2026 Dec 9",
+    "abstract": "Occupational stress affects employees' health. Biofeedback provides real-time physiological information to support self-regulation, but interventions vary in terms of devices, protocols, populations, and outcomes. However, these effects across psychological, physiological, and pain-related domains remain uncertain.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43159712/",
+    "score": 33
   },
   "alternates": [
     {
-      "pmid": "43153225",
-      "title": "Changes in Body Composition in Breast Cancer Survivors After a Lifestyle Intervention: A Post Hoc Analysis of the PREDICOP Randomized Clinical Trial.",
-      "authors": "Bonet C, Nadal-Zaragoza N, Castro-Espin C",
-      "journal": "JAMA Netw Open",
-      "pubdate": "2026 Dec 1",
-      "abstract": "",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43153225/",
-      "score": 9
-    },
-    {
-      "pmid": "43144359",
-      "title": "Effect of Perioperative Dexmedetomidine on Early Postoperative Sleep Quality in Patients Undergoing Hemorrhoidectomy Under Spinal Anesthesia: A Randomized, Double-Blind, Placebo-Controlled Trial.",
-      "authors": "Huang Y, Yang X, Zhou Y",
-      "journal": "J Pain Res",
+      "pmid": "43156844",
+      "title": "Comparative effects of exercise types on cognitive function in patients with Parkinson's disease: a systematic review and network meta-analysis.",
+      "authors": "Li Y, Wang L, Sun Y",
+      "journal": "Front Psychol",
       "pubdate": "2026",
       "abstract": "",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43144359/",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43156844/",
+      "score": 19
+    },
+    {
+      "pmid": "43160789",
+      "title": "Pathogen viability in respiratory aerosols of chronic respiratory diseases: a systematic review and meta-analysis.",
+      "authors": "Tay G, Chan N, Jones M",
+      "journal": "BMJ Open Respir Res",
+      "pubdate": "2026 Dec 9",
+      "abstract": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43160789/",
+      "score": 19
+    },
+    {
+      "pmid": "43159705",
+      "title": "Social Media Use, Mental Health, and Psychiatric Risk in Young Adults: The Urgent Need for Large-Scale, Long-Term Randomized Clinical Trials.",
+      "authors": "Pérez-Araluce R, Recarey-Rodríguez AE, Quintero J",
+      "journal": "JMIR Ment Health",
+      "pubdate": "2026 Dec 9",
+      "abstract": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43159705/",
       "score": 7
     },
     {
-      "pmid": "43145035",
-      "title": "Natural Compound Ligstroside Ameliorates Age-Related Conditions and Improves Healthspan in Mice and Caenorhabditis elegans.",
-      "authors": "Hu Y, He J, Zhong W",
-      "journal": "Aging Cell",
-      "pubdate": "2026 Dec",
+      "pmid": "43160795",
+      "title": "A Stepped-wedge trial of a community-led mental well-being and psychological preparedness intervention for extreme weather events in rural Australia: protocol for the Equip study.",
+      "authors": "Hurrell C, Tully PJ, Gunn KM",
+      "journal": "BMJ Open",
+      "pubdate": "2026 Dec 9",
       "abstract": "",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43145035/",
-      "score": 7
-    },
-    {
-      "pmid": "43150032",
-      "title": "Cholangiocarcinoma with Radiofrequency Ablation or Photodynamic Therapy (CARP) study: study protocol for a multi-center, randomized, controlled trial comparing endobiliary radiofrequency ablation and photodynamic therapy in patients with advanced perihilar cholangiocarcinomas.",
-      "authors": "Vu Trung K, Prettin C, Wannhoff A",
-      "journal": "BMC Gastroenterol",
-      "pubdate": "2026 Dec 6",
-      "abstract": "",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43150032/",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43160795/",
       "score": 7
     }
   ]
