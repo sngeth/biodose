@@ -1,54 +1,54 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-12",
   "article": {
-    "pmid": "43159712",
-    "title": "Effects of Biofeedback Interventions on Psychological, Physiological, and Pain-Related Outcomes in Employees: Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
-    "authors": "Ye X, Liang R, Liu R",
-    "journal": "J Med Internet Res",
-    "pubdate": "2026 Dec 9",
-    "abstract": "Occupational stress affects employees' health. Biofeedback provides real-time physiological information to support self-regulation, but interventions vary in terms of devices, protocols, populations, and outcomes. However, these effects across psychological, physiological, and pain-related domains remain uncertain.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43159712/",
-    "score": 33
+    "pmid": "43166922",
+    "title": "Exploring the Muscle-Bone-Fat Crosstalk: A Systematic Review and Meta-Analysis of Muscle Fat Infiltration and Bone.",
+    "authors": "Liu C, Fong MK, Wong HY",
+    "journal": "J Cachexia Sarcopenia Muscle",
+    "pubdate": "2026 Dec",
+    "abstract": "Interactions among muscle, bone and fat contribute to the development of several musculoskeletal disorders, including sarcopenia, osteoporosis, fracture and osteoarthritis (OA). This review systematically evaluates the relationship between muscle fat infiltration and orthopaedic disorders, which may help identify novel preventive and therapeutic strategies for bone diseases.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43166922/",
+    "score": 19
   },
   "alternates": [
     {
-      "pmid": "43156844",
-      "title": "Comparative effects of exercise types on cognitive function in patients with Parkinson's disease: a systematic review and network meta-analysis.",
-      "authors": "Li Y, Wang L, Sun Y",
-      "journal": "Front Psychol",
+      "pmid": "43165885",
+      "title": "Narrative exposure therapy versus treatment as usual for the treatment of PTSD in young refugees: a randomized controlled trial.",
+      "authors": "Wilker S, Neuner F, Wittmann J",
+      "journal": "Eur J Psychotraumatol",
+      "pubdate": "2026 Dec",
+      "abstract": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43165885/",
+      "score": 17
+    },
+    {
+      "pmid": "43167208",
+      "title": "Head-to-head comparison of ECPELLA versus VA-ECMO in Acute Myocardial Infarction associated cardiogenic shock: a meta-analysis.",
+      "authors": "Chatzis G, Syntila S, Kano F",
+      "journal": "ESC Heart Fail",
+      "pubdate": "2026 Dec 11",
+      "abstract": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43167208/",
+      "score": 13
+    },
+    {
+      "pmid": "43163788",
+      "title": "Weight management strategies and aeromedical support for military pilots: a narrative review of interventions and regulatory practices.",
+      "authors": "He H, Gao Q, Wang Y",
+      "journal": "Front Public Health",
       "pubdate": "2026",
       "abstract": "",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43156844/",
-      "score": 19
-    },
-    {
-      "pmid": "43160789",
-      "title": "Pathogen viability in respiratory aerosols of chronic respiratory diseases: a systematic review and meta-analysis.",
-      "authors": "Tay G, Chan N, Jones M",
-      "journal": "BMJ Open Respir Res",
-      "pubdate": "2026 Dec 9",
-      "abstract": "",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43160789/",
-      "score": 19
-    },
-    {
-      "pmid": "43159705",
-      "title": "Social Media Use, Mental Health, and Psychiatric Risk in Young Adults: The Urgent Need for Large-Scale, Long-Term Randomized Clinical Trials.",
-      "authors": "Pérez-Araluce R, Recarey-Rodríguez AE, Quintero J",
-      "journal": "JMIR Ment Health",
-      "pubdate": "2026 Dec 9",
-      "abstract": "",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43159705/",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43163788/",
       "score": 7
     },
     {
-      "pmid": "43160795",
-      "title": "A Stepped-wedge trial of a community-led mental well-being and psychological preparedness intervention for extreme weather events in rural Australia: protocol for the Equip study.",
-      "authors": "Hurrell C, Tully PJ, Gunn KM",
-      "journal": "BMJ Open",
-      "pubdate": "2026 Dec 9",
+      "pmid": "43165913",
+      "title": "Supplementation with an emulsifier-containing blend improves growth and nutrient utilization and modulates lipid metabolism and cecal microbiota across metabolizable energy levels in yellow-feathered broilers.",
+      "authors": "He X, Wang S, Jiang X",
+      "journal": "Poult Sci",
+      "pubdate": "2026 Dec 2",
       "abstract": "",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43160795/",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43165913/",
       "score": 7
     }
   ]
