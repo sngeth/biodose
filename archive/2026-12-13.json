@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-13",
+  "article": {
+    "pmid": "43176773",
+    "title": "An Improved Route for the Synthesis of Broflanilide.",
+    "authors": "Liu G, Zhang X, Cao S",
+    "journal": "Molecules",
+    "pubdate": "2026 Nov 27",
+    "abstract": "A modified synthetic process for Broflanilide based on existing routes was developed. Noticeably, the key intermediate of Boflanilide, 2-fluoro-3-( N -methylbenzamido)benzoic acid 6 , was readily synthesized in only three steps. Furthermore, nitroarene 2 could be rapidly reduced with tetrahydroxydiboron (B 2 (OH) 4 ) to aromatic amine 3 within 5 min at room temperature. Delightfully, intermediates 4 (methyl 3-benzamido-2-fluorobenzoate) and 6 (2-fluoro-3-(N-methylbenzamido)benzoic acid) could be successfully synthesized from intermediates 2 and 4 , respectively, via a one-pot two-step procedure without isolation of intermediates 3 (methyl 3-amino-2-fluorobenzoate) and 5 (methyl 2-fluoro-3-(N-methylbenzamido)benzoate). It is noteworthy that all procedures could be safely scaled up to gram quantities of the desired Broflanilide and related intermediates under the modified conditions, with no loss in yield or quality.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43176773/",
+    "score": 7
+  },
+  "alternates": [
+    {
+      "pmid": "43177639",
+      "title": "Development of a Carvacrol-Loaded Foamed Pullulan Hydrogel with an Enhanced Water Content for Active Packaging of Sea Bass Fillets.",
+      "authors": "Chou YC, Lu YH, Yu YC",
+      "journal": "Foods",
+      "pubdate": "2026 Dec 2",
+      "abstract": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43177639/",
+      "score": 7
+    },
+    {
+      "pmid": "43177681",
+      "title": "Strategy of Lactic Acid Bacteria Co-Fermentation to Regulate Postharvest Metabolic Changes and Enhance Quality in 'Xuxiang' Kiwifruit Juice.",
+      "authors": "Chen J, Xie S, Wang R",
+      "journal": "Foods",
+      "pubdate": "2026 Dec 4",
+      "abstract": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43177681/",
+      "score": 7
+    },
+    {
+      "pmid": "43177699",
+      "title": "Isolation of a Pyrroloquinoline Quinone-Producing Bacillus Strain from Natto and Enhancement of PQQ Production via Fermentation Optimization.",
+      "authors": "Liang X, Liu X, Li B",
+      "journal": "Foods",
+      "pubdate": "2026 Dec 7",
+      "abstract": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43177699/",
+      "score": 7
+    },
+    {
+      "pmid": "43177708",
+      "title": "High-intensity interval training to improve symptoms and exercise capacity in deployment-related respiratory disease: a pilot study of feasibility.",
+      "authors": "Forbes LM, Cillay J, Brown MB",
+      "journal": "Ann Med",
+      "pubdate": "2026 Dec",
+      "abstract": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43177708/",
+      "score": 7
+    }
+  ]
+}
