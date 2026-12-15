@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-15",
+  "article": {
+    "pmid": "43177699",
+    "title": "Isolation of a Pyrroloquinoline Quinone-Producing Bacillus Strain from Natto and Enhancement of PQQ Production via Fermentation Optimization.",
+    "authors": "Liang X, Liu X, Li B",
+    "journal": "Foods",
+    "pubdate": "2026 Dec 7",
+    "abstract": "Pyrroloquinoline quinone (PQQ), a crucial redox cofactor with significant anti-aging potential, is notably enriched in fermented soybean products, yet high-yield food-grade producer strains remain scarce. In this study, we isolated 158 bacterial strains from 12 batches of traditional fermented soybean products (Sojae Semen Preparatum, Douchi and Natto). Strain S10-2, identified as Bacillus sp. by morphological and 16S rDNA phylogenetic analysis, produced 3.44 mg/L of PQQ, comparable to the highest value obtained in the screen. To enhance the yield, single-factor experiments followed by orthogonal array design were employed to optimize the liquid fermentation conditions. The optimal parameters were soybean powder at 90 g/L, glucose at 20 g/L, NaCl at 0.5 g/L, inoculum size of 1%, and temperature of 35 &#xb0;C. Under these conditions, the PQQ titer reached 90.92 &#xb1; 1.15 mg/L, a 26.4-fold improvement over the initial level. Furthermore, the optimized fermentation extract reduced intracellular ROS and protected HUVECs against D-galactose-induced injury, and improved selected ageing-associated phenotypes in Caenorhabditis elegans , including a modest extension of mean lifespan. This is the first report of a Bacillus strain isolated from Natto with PQQ-producing capability, and the optimized process provides a basis for the further development of PQQ-enriched fermented ingredients. Assessment of process scalability, downstream recovery and product safety is required before any food application is considered.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43177699/",
+    "score": 7
+  },
+  "alternates": [
+    {
+      "pmid": "43180924",
+      "title": "Effects of six weeks of Pyrroloquinoline quinone supplementation on exercise substrate utilization, resting metabolism, and metabolomic profiles in recreational basketball players: a randomized placebo-controlled trial.",
+      "authors": "Simoni L, Charrier D, Cerullo G",
+      "journal": "J Int Soc Sports Nutr",
+      "pubdate": "2026 Dec 30",
+      "abstract": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43180924/",
+      "score": 7
+    },
+    {
+      "pmid": "43181199",
+      "title": "Fatostatin enhances paclitaxel sensitivity by suppressing SREBP1-mediated lipogenesis, an axis modulated by AKT.",
+      "authors": "Tong J, Ma X, Li S",
+      "journal": "Transl Oncol",
+      "pubdate": "2026 Dec 13",
+      "abstract": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43181199/",
+      "score": 7
+    },
+    {
+      "pmid": "43178113",
+      "title": "Beyond the parietal cortex: amyloid-β and phosphorylated tau immunoreactivity across five brain regions in stranded mediterranean bottlenose and striped dolphins.",
+      "authors": "Testori C, Orekhova K, Favole A",
+      "journal": "Front Neurosci",
+      "pubdate": "2026",
+      "abstract": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43178113/",
+      "score": 5
+    },
+    {
+      "pmid": "43178506",
+      "title": "Molecular basis of IGF1 as a double-edged sword in longevity and cancer.",
+      "authors": "Li X, Li J, Dong W",
+      "journal": "Front Mol Biosci",
+      "pubdate": "2026",
+      "abstract": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43178506/",
+      "score": 5
+    }
+  ]
+}
