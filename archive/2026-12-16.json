@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-16",
+  "article": {
+    "pmid": "43185975",
+    "title": "Muévete conCiencia: Study protocol for a randomized controlled trial of dual-task exercise, Tai Chi, and cognitive training on executive functions and stress in university students.",
+    "authors": "Rodríguez-Vera M, Pinto C, Báez C",
+    "journal": "PLoS One",
+    "pubdate": "2026",
+    "abstract": "The transition to higher education is characterized by increased academic demands and psychosocial stress, which may negatively affect cognitive functioning and student well-being. Executive functions (working memory, inhibitory control, and cognitive flexibility) are critical for academic adaptation and can be enhanced through structured interventions. Physical exercise, mind-body practices, and cognitive training have demonstrated potential benefits for executive functioning and stress reduction; however, few randomized controlled trials have directly compared interventions with different physical and cognitive demands in university students, particularly in Latin America. This protocol describes a three-arm, parallel-group randomized controlled trial designed to evaluate the effects of a 12-week intervention on executive functions and stress in university students. The study will recruit 297 health science students aged 18-25 years from Universidad San Sebasti&#xe1;n, Concepci&#xf3;n, Chile. Participants will be randomly assigned in a 1:1:1 ratio to one of three interventions, dual-task exercise (DT), Tai Chi (TC), or cognitive training (CT). The primary outcome will be executive function, assessed using standardized neuropsychological measures. Secondary outcomes will include working memory, inhibitory control, cognitive flexibility, psychological outcomes, morning salivary cortisol, physical activity, handgrip strength, and body-composition measures. All analyses will follow the intention-to-treat principle. Intervention effects will be assessed using mixed repeated-measures ANOVA, with the group&#x2009;&#xd7;&#x2009;time interaction as the primary contrast, complemented by ANCOVA of change from baseline scores (post-intervention minus baseline), adjusted for baseline values and sex. Prespecified pairwise comparisons will be adjusted using the sequential Holm procedure, with adjusted between group differences and 95% confidence intervals emphasized and Cohen's d reported as a complementary effect-size measure. This trial will compare the relative effects of DT, TC and CT on executive functions and stress in university students. Its main limitations include the absence of a non-intervention control group, single-time-point morning cortisol sampling, and recruitment from one Chilean university. The study has received institutional ethics and biosafety approvals is registered at ClinicalTrials.gov (NCT07443904).",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43185975/",
+    "score": 17
+  },
+  "alternates": [
+    {
+      "pmid": "43180924",
+      "title": "Effects of six weeks of Pyrroloquinoline quinone supplementation on exercise substrate utilization, resting metabolism, and metabolomic profiles in recreational basketball players: a randomized placebo-controlled trial.",
+      "authors": "Simoni L, Charrier D, Cerullo G",
+      "journal": "J Int Soc Sports Nutr",
+      "pubdate": "2026 Dec 30",
+      "abstract": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43180924/",
+      "score": 7
+    },
+    {
+      "pmid": "43185979",
+      "title": "Data-driven image enhancement for high-density diffuse optical tomography for human retinotopy.",
+      "authors": "Evans JO, Speh E, Eggebrecht AT",
+      "journal": "PLoS One",
+      "pubdate": "2026",
+      "abstract": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185979/",
+      "score": 7
+    },
+    {
+      "pmid": "43186037",
+      "title": "Impact of dihydroartemisinin-piperaquine on hemoglobin levels, risk of anemia, and morbidity in infants: A secondary analysis of data from a randomized controlled clinical trial.",
+      "authors": "Kantonya MS, Banda CG, Kapulula MD",
+      "journal": "PLoS One",
+      "pubdate": "2026",
+      "abstract": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43186037/",
+      "score": 7
+    },
+    {
+      "pmid": "43178506",
+      "title": "Molecular basis of IGF1 as a double-edged sword in longevity and cancer.",
+      "authors": "Li X, Li J, Dong W",
+      "journal": "Front Mol Biosci",
+      "pubdate": "2026",
+      "abstract": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43178506/",
+      "score": 5
+    }
+  ]
+}
