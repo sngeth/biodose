@@ -12,43 +12,43 @@
   },
   "alternates": [
     {
-      "pmid": "43180924",
-      "title": "Effects of six weeks of Pyrroloquinoline quinone supplementation on exercise substrate utilization, resting metabolism, and metabolomic profiles in recreational basketball players: a randomized placebo-controlled trial.",
-      "authors": "Simoni L, Charrier D, Cerullo G",
-      "journal": "J Int Soc Sports Nutr",
-      "pubdate": "2026 Dec 30",
+      "pmid": "43189468",
+      "title": "Effects of a web-based debiasing intervention on Brazilian psychologists' accuracy on major depressive disorder diagnostic tasks: a randomized training intervention.",
+      "authors": "Manara KM, Youngstrom EA, Langfus JA",
+      "journal": "Front Psychol",
+      "pubdate": "2026",
       "abstract": "",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43180924/",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43189468/",
+      "score": 9
+    },
+    {
+      "pmid": "43192104",
+      "title": "Adaptive and Nonadaptive Immersive Virtual Reality Exergame Mechanics for Poststroke Upper Limb Rehabilitation: Exploratory Nonrandomized Nonconcurrent Comparative Study.",
+      "authors": "Villada Castillo JF, Muñoz Cardona JE",
+      "journal": "JMIR Rehabil Assist Technol",
+      "pubdate": "2026 Dec 15",
+      "abstract": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43192104/",
       "score": 7
     },
     {
-      "pmid": "43185979",
-      "title": "Data-driven image enhancement for high-density diffuse optical tomography for human retinotopy.",
-      "authors": "Evans JO, Speh E, Eggebrecht AT",
-      "journal": "PLoS One",
+      "pmid": "43178834",
+      "title": "Diagnosis-informed nutritional and lifestyle management of sarcopenic obesity in Asian older adults: a population-aware narrative review.",
+      "authors": "Wang W, Diao Y, Hu R",
+      "journal": "Front Nutr",
       "pubdate": "2026",
       "abstract": "",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43185979/",
-      "score": 7
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43178834/",
+      "score": 5
     },
     {
-      "pmid": "43186037",
-      "title": "Impact of dihydroartemisinin-piperaquine on hemoglobin levels, risk of anemia, and morbidity in infants: A secondary analysis of data from a randomized controlled clinical trial.",
-      "authors": "Kantonya MS, Banda CG, Kapulula MD",
-      "journal": "PLoS One",
+      "pmid": "43178852",
+      "title": "Calibration of the Stunkard figure rating scale against measured BMI in young adult women in Türkiye: a cross-sectional study.",
+      "authors": "Küçükerdönmez Ö, Meseri R, Türker PF",
+      "journal": "Front Nutr",
       "pubdate": "2026",
       "abstract": "",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43186037/",
-      "score": 7
-    },
-    {
-      "pmid": "43178506",
-      "title": "Molecular basis of IGF1 as a double-edged sword in longevity and cancer.",
-      "authors": "Li X, Li J, Dong W",
-      "journal": "Front Mol Biosci",
-      "pubdate": "2026",
-      "abstract": "",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43178506/",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43178852/",
       "score": 5
     }
   ]
