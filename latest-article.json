@@ -1,55 +1,55 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "article": {
-    "pmid": "43185975",
-    "title": "Muévete conCiencia: Study protocol for a randomized controlled trial of dual-task exercise, Tai Chi, and cognitive training on executive functions and stress in university students.",
-    "authors": "Rodríguez-Vera M, Pinto C, Báez C",
-    "journal": "PLoS One",
+    "pmid": "43189818",
+    "title": "Effects of chatbot-based interventions for youth mental health: a systematic review.",
+    "authors": "Ziemiene L, Grimaldos J, Dumarkaite A",
+    "journal": "Front Psychiatry",
     "pubdate": "2026",
-    "abstract": "The transition to higher education is characterized by increased academic demands and psychosocial stress, which may negatively affect cognitive functioning and student well-being. Executive functions (working memory, inhibitory control, and cognitive flexibility) are critical for academic adaptation and can be enhanced through structured interventions. Physical exercise, mind-body practices, and cognitive training have demonstrated potential benefits for executive functioning and stress reduction; however, few randomized controlled trials have directly compared interventions with different physical and cognitive demands in university students, particularly in Latin America. This protocol describes a three-arm, parallel-group randomized controlled trial designed to evaluate the effects of a 12-week intervention on executive functions and stress in university students. The study will recruit 297 health science students aged 18-25 years from Universidad San Sebasti&#xe1;n, Concepci&#xf3;n, Chile. Participants will be randomly assigned in a 1:1:1 ratio to one of three interventions, dual-task exercise (DT), Tai Chi (TC), or cognitive training (CT). The primary outcome will be executive function, assessed using standardized neuropsychological measures. Secondary outcomes will include working memory, inhibitory control, cognitive flexibility, psychological outcomes, morning salivary cortisol, physical activity, handgrip strength, and body-composition measures. All analyses will follow the intention-to-treat principle. Intervention effects will be assessed using mixed repeated-measures ANOVA, with the group&#x2009;&#xd7;&#x2009;time interaction as the primary contrast, complemented by ANCOVA of change from baseline scores (post-intervention minus baseline), adjusted for baseline values and sex. Prespecified pairwise comparisons will be adjusted using the sequential Holm procedure, with adjusted between group differences and 95% confidence intervals emphasized and Cohen's d reported as a complementary effect-size measure. This trial will compare the relative effects of DT, TC and CT on executive functions and stress in university students. Its main limitations include the absence of a non-intervention control group, single-time-point morning cortisol sampling, and recruitment from one Chilean university. The study has received institutional ethics and biosafety approvals is registered at ClinicalTrials.gov (NCT07443904).",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43185975/",
-    "score": 17
+    "abstract": "The transition spanning late adolescence to emerging adulthood represents a period of heightened vulnerability for psychiatric disorders, yet structural barriers create a substantial treatment gap. Chatbot-based interventions may offer a scalable, low-barrier alternative to traditional mental health services.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43189818/",
+    "score": 13
   },
   "alternates": [
     {
-      "pmid": "43189468",
-      "title": "Effects of a web-based debiasing intervention on Brazilian psychologists' accuracy on major depressive disorder diagnostic tasks: a randomized training intervention.",
-      "authors": "Manara KM, Youngstrom EA, Langfus JA",
+      "pmid": "43193199",
+      "title": "Drug-induced liver injury in children: a systematic review on cases reported.",
+      "authors": "Indenhoek D, Wouters I, De Bruyne P",
+      "journal": "BMJ Paediatr Open",
+      "pubdate": "2026 Dec 15",
+      "abstract": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193199/",
+      "score": 11
+    },
+    {
+      "pmid": "43189363",
+      "title": "Brief EMDR intervention for secondary traumatic stress among refugee care workers: a pilot study.",
+      "authors": "Rzepka-Marot I, Gebhardt N, Hummel S",
       "journal": "Front Psychol",
       "pubdate": "2026",
       "abstract": "",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43189468/",
-      "score": 9
-    },
-    {
-      "pmid": "43192104",
-      "title": "Adaptive and Nonadaptive Immersive Virtual Reality Exergame Mechanics for Poststroke Upper Limb Rehabilitation: Exploratory Nonrandomized Nonconcurrent Comparative Study.",
-      "authors": "Villada Castillo JF, Muñoz Cardona JE",
-      "journal": "JMIR Rehabil Assist Technol",
-      "pubdate": "2026 Dec 15",
-      "abstract": "",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43192104/",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43189363/",
       "score": 7
     },
     {
-      "pmid": "43178834",
-      "title": "Diagnosis-informed nutritional and lifestyle management of sarcopenic obesity in Asian older adults: a population-aware narrative review.",
-      "authors": "Wang W, Diao Y, Hu R",
-      "journal": "Front Nutr",
+      "pmid": "43189696",
+      "title": "Oral surgical interventions in institutionalized elderly.",
+      "authors": "Petrovski M, Nikolovski B, Arsovski L",
+      "journal": "Front Dent Med",
       "pubdate": "2026",
       "abstract": "",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43178834/",
-      "score": 5
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43189696/",
+      "score": 7
     },
     {
-      "pmid": "43178852",
-      "title": "Calibration of the Stunkard figure rating scale against measured BMI in young adult women in Türkiye: a cross-sectional study.",
-      "authors": "Küçükerdönmez Ö, Meseri R, Türker PF",
+      "pmid": "43189858",
+      "title": "Precision nutrition and dietary interventions in the management of metabolic dysfunction-associated steatotic liver disease: current evidence, weight-independent mechanisms, and stratified nutritional strategies.",
+      "authors": "Yang W, Zhou C, Qi T",
       "journal": "Front Nutr",
       "pubdate": "2026",
       "abstract": "",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43178852/",
-      "score": 5
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43189858/",
+      "score": 7
     }
   ]
 }
