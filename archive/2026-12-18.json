@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-18",
+  "article": {
+    "pmid": "43202340",
+    "title": "Effect of AI-Based Linguistically Tailored Health Messages on Encouraging Plant-Based Food Choices in Adolescents: Protocol for a Randomized Controlled Trial.",
+    "authors": "Blok DJ, Schlicht J, Simoski B",
+    "journal": "JMIR Res Protoc",
+    "pubdate": "2026 Dec 14",
+    "abstract": "Adolescents are often exposed to social media environments saturated with unhealthy, calorie-dense food content, which contributes to poor dietary habits and increases the risk of developing food-related diseases later in life. To address this problem, a communication strategy is needed that is both relevant and engaging for youth and effective and scalable in promoting a healthy diet. In this study, we explore the potential of linguistic tailoring as a novel and scalable tool to enhance the persuasiveness and salience of health-related messages targeted at adolescents. To automate this tailoring process, we leverage large language models (LLMs) to analyze adolescents' linguistic styles and apply these identified styles to a set of health intervention messages.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43202340/",
+    "score": 17
+  },
+  "alternates": [
+    {
+      "pmid": "43197010",
+      "title": "Reducing Suicide Risk Among Care Partners of Persons With Alzheimer Disease and Alzheimer Disease-Related Dementias: Protocol for Adapting, Implementing, and Evaluating a Dialectical Behavior Therapy Skills Training Intervention.",
+      "authors": "Mitchell SM, Littlefield AK, Van Allen J",
+      "journal": "JMIR Res Protoc",
+      "pubdate": "2026 Dec 16",
+      "abstract": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43197010/",
+      "score": 7
+    },
+    {
+      "pmid": "43198001",
+      "title": "Music Interventions for Migraine: Protocol for a Scoping Review-Informed Mixed Methods Pilot Feasibility Study.",
+      "authors": "Story KM, Burrone L, Minnix K",
+      "journal": "JMIR Res Protoc",
+      "pubdate": "2026 Dec 16",
+      "abstract": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198001/",
+      "score": 7
+    },
+    {
+      "pmid": "43199089",
+      "title": "SAFER Karachi: Strengthening an Adapted Fall prevention intervention for Resilience in older adults in Karachi - a pilot study protocol.",
+      "authors": "Sameen S, Minaz A, Patel MJ",
+      "journal": "BMJ Open",
+      "pubdate": "2026 Dec 16",
+      "abstract": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43199089/",
+      "score": 7
+    },
+    {
+      "pmid": "43199107",
+      "title": "Protocol for an economic evaluation of a multicomponent rehabilitation intervention for burn injuries in Pakistan.",
+      "authors": "Ashraf T, Waheed F, Sattar A",
+      "journal": "BMJ Open",
+      "pubdate": "2026 Dec 16",
+      "abstract": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43199107/",
+      "score": 7
+    }
+  ]
+}
