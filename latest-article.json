@@ -1,54 +1,54 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "article": {
-    "pmid": "43215965",
-    "title": "Effects of polyphenol-rich food supplementation on post-exercise recovery in team sport athletes: a systematic review and three-level meta-analysis.",
-    "authors": "Wang T, Li J, Zhang Y",
-    "journal": "J Int Soc Sports Nutr",
-    "pubdate": "2026 Dec 30",
-    "abstract": "Polyphenol-rich foods have been proposed as nutritional strategies to accelerate post-exercise recovery; however, quantitative evidence specific to team-sport athletes remain limited. This systematic review and three-level meta-analysis evaluated the effects of polyphenol-rich food supplementation on biochemical, perceptual, and neuromuscular recovery outcomes in team-sport athletes.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43215965/",
-    "score": 19
+    "pmid": "43217493",
+    "title": "Comparative efficacy of six traditional Chinese mind-body exercise therapies on sleep quality and quality of life in middle-aged and elderly patients with sleep disorders: a network meta-analysis of 62 randomized controlled trials.",
+    "authors": "Sun W, Zhang Y, Li X",
+    "journal": "PeerJ",
+    "pubdate": "2026",
+    "abstract": "Sleep disorders represent a prevalent health challenge among middle-aged and elderly populations worldwide, significantly impairing quality of life and elevating the risk of chronic comorbidities. Traditional Chinese Mind-Body Exercises (TCMBEs) have gained clinical prominence as safe, non-pharmacological interventions. However, a comprehensive, multi-dimensional comparison of different TCMBEs regarding their relative efficacy remains unavailable. This study employed a network meta-analysis (NMA) to evaluate the comparative effectiveness of six common TCMBEs for middle-aged and elderly patients with sleep disorders.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43217493/",
+    "score": 25
   },
   "alternates": [
     {
-      "pmid": "43216810",
-      "title": "Influence of hydroxychloroquine on congenital malformations in pregnant patients with SLE: a systematic review and meta-analysis.",
-      "authors": "Zhu Q, Xie H, Wang J",
-      "journal": "Lupus Sci Med",
-      "pubdate": "2026 Dec 19",
+      "pmid": "43217278",
+      "title": "Effects of Zinc Supplementation on Cardiovascular Risk-Related Biomarkers and Anthropometric Measures in Patients Undergoing Hemodialysis: A Systematic Review and Meta-Analysis of Randomized Clinical Trials.",
+      "authors": "Barghchi H, Mohtashamian A, Nikbakht-Jam I",
+      "journal": "Food Sci Nutr",
+      "pubdate": "2026 Dec",
       "abstract": "",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43216810/",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43217278/",
+      "score": 21
+    },
+    {
+      "pmid": "43217975",
+      "title": "Effects of transcranial magnetic stimulation on smoking behavior, cigarette craving and cognitive control in cigarette smoking: A systematic review and meta-analysis.",
+      "authors": "Schulte MHJ, Simon S, van Sante N",
+      "journal": "Neurosci Biobehav Rev",
+      "pubdate": "2026 Dec 20",
+      "abstract": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43217975/",
       "score": 19
     },
     {
-      "pmid": "43214915",
-      "title": "A dance intervention delivered in routine practice is associated with improved health among adolescents with emotional and somatic symptoms.",
-      "authors": "Arvidsson Lindvall M, Philipson A",
-      "journal": "Public Health Pract (Oxf)",
-      "pubdate": "2027 Jun",
-      "abstract": "",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43214915/",
-      "score": 9
-    },
-    {
-      "pmid": "43214478",
-      "title": "Psychological interventions for cancer pain: Clinical evidence, candidate cognitive-neural-immune mechanisms, and evidentiary boundaries.",
-      "authors": "Cai L, Zhang F, Wang Y",
-      "journal": "Brain Behav Immun Health",
+      "pmid": "43217045",
+      "title": "Caffeine consumption and sleep quality among university students in KSA: A systematic review.",
+      "authors": "Aloufi N, Tokhtah JA, Aljohani J",
+      "journal": "J Taibah Univ Med Sci",
       "pubdate": "2026 Dec",
       "abstract": "",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43214478/",
-      "score": 7
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43217045/",
+      "score": 11
     },
     {
-      "pmid": "43214736",
-      "title": "High-level production of β-elemene in Komagataella phaffii via PLM-assisted engineering of germacrene A synthase and efflux enhancement.",
-      "authors": "Ye C, Li X, Zhu Y",
-      "journal": "Synth Syst Biotechnol",
-      "pubdate": "2027 Jun",
+      "pmid": "43215973",
+      "title": "Dietary supplements in female soccer players: a scoping review of intervention and usage studies.",
+      "authors": "Dergaa I, Ceylan Hİ, Stefanica V",
+      "journal": "J Int Soc Sports Nutr",
+      "pubdate": "2026 Dec 30",
       "abstract": "",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43214736/",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215973/",
       "score": 7
     }
   ]
