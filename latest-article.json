@@ -1,55 +1,55 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "article": {
-    "pmid": "43226382",
-    "title": "Spinal Cord Stimulation Cost Savings Analysis: Systematic Review of the Medical Literature.",
-    "authors": "Zhitny VP, Giri R, Zhu M",
-    "journal": "Pain Physician",
-    "pubdate": "2026 Dec",
-    "abstract": "Chronic pain is the leading cause of disability worldwide, driving substantial healthcare utilization and societal costs. Many patients fail to achieve durable relief from conventional medical management (CMM) or surgery, leading to ongoing pain, loss of function, and in a subset of individuals, reliance on long-term opioid therapy. Spinal cord stimulation (SCS) has emerged as a minimally invasive treatment for chronic radicular low back pain that has the potential to reduce pain and improve quality of life, decrease opioid dependence, and lower healthcare resource use. However, given the high overall cost associated with SCS implementation and follow-up care, it is critical to assess the long-term economics of the modality in the context of value-based healthcare.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43226382/",
+    "pmid": "43240972",
+    "title": "Systematic review and quality appraisal of clinical practice guidelines and consensus statements on the treatment of hypothyroidism using AGREE II and AGREE-REX: a protocol.",
+    "authors": "Kozak SM, Ghaznavi SA, Lorenzetti DL",
+    "journal": "BMJ Open",
+    "pubdate": "2026 Dec 24",
+    "abstract": "Hypothyroidism is one of the most common endocrine conditions, yet significant uncertainty persists regarding the role of combination levothyroxine (LT4) and liothyronine (LT3) therapy. Clinical practice guidelines (CPGs) and consensus statements offer discordant recommendations on combination therapy, creating challenges for clinicians and patients navigating treatment decisions. The objective of this systematic review is to critically appraise the quality of CPGs and consensus statements addressing hypothyroidism management and to characterise the nature and extent of discordance in combination therapy recommendations across these documents.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43240972/",
     "score": 11
   },
   "alternates": [
     {
-      "pmid": "43233372",
-      "title": "Effects of Exergame Intervention on Arterial Stiffness in Adults With Metabolic Syndrome: Pilot Randomized Trial.",
-      "authors": "Jo EA, Kim CB, Park JJ",
-      "journal": "JMIR Serious Games",
-      "pubdate": "2026 Dec 23",
+      "pmid": "43238996",
+      "title": "Dopamine/ε-Polylysine Co-Deposition Enables Tight Ultrafiltration Membrane with Enhanced Dye/Salt Selectivity.",
+      "authors": "Yu Z, Kong N, Jullok N",
+      "journal": "Membranes (Basel)",
+      "pubdate": "2026 Dec 16",
       "abstract": "",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43233372/",
-      "score": 9
-    },
-    {
-      "pmid": "43225753",
-      "title": "Rewards, Determinants, and Barriers of Adherence in Diet and Physical Activity Self-Monitoring: Participant Perspectives From the 12-Month mLife Weight Loss Intervention.",
-      "authors": "DuBois KE, Carter K, Delgado-Diaz DC",
-      "journal": "Obes Sci Pract",
-      "pubdate": "2026 Dec",
-      "abstract": "",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43225753/",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43238996/",
       "score": 7
     },
     {
-      "pmid": "43226126",
-      "title": "Long-term treatment with C-type natriuretic peptide improves diastolic function in a mouse model of HFpEF.",
-      "authors": "Arunthavarajah D, Ndongson-Dongmo B, Calamera G",
-      "journal": "JCI Insight",
-      "pubdate": "2026 Dec 22",
+      "pmid": "43239848",
+      "title": "Combination of the Dual Pan-PI3K/PIM Inhibitor IBL-202 With Venetoclax Enhances Apoptotic Priming and Is an Effective Targeted Treatment Approach in Mantle Cell Lymphoma.",
+      "authors": "Gaiderov A, Köstler M, Burkhard-Meier A",
+      "journal": "Cancer Med",
+      "pubdate": "2027 Jan",
       "abstract": "",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43226126/",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43239848/",
       "score": 7
     },
     {
-      "pmid": "43227801",
-      "title": "Ultrasound-assisted enzymatic hydrolysis improves structural, physicochemical, functional characteristics, in vitro and in vivo antioxidant activities of Ophiocordyceps sinensis protein hydrolysates.",
-      "authors": "Lin S, Zhou X, Guo Y",
-      "journal": "Ultrason Sonochem",
-      "pubdate": "2026 Dec 19",
+      "pmid": "43240663",
+      "title": "Liraglutide targets PERK-Parkin to improve angiogenesis in diabetic mice with limb ischemia by regulating ER-mitochondria contact and Ca(2+) homeostasis.",
+      "authors": "Zhou Q, Liang W, Gao M",
+      "journal": "Mol Metab",
+      "pubdate": "2026 Dec 24",
       "abstract": "",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43227801/",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240663/",
       "score": 7
+    },
+    {
+      "pmid": "43238806",
+      "title": "Study of ROS and Apoptosis Pathways in Anticancer Mechanisms of Green-Synthesized WO(3) Nanoparticles.",
+      "authors": "Ahamed M, Akhtar MJ",
+      "journal": "J Funct Biomater",
+      "pubdate": "2026 Dec 9",
+      "abstract": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43238806/",
+      "score": 5
     }
   ]
 }
